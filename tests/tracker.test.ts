@@ -104,7 +104,9 @@ test('the issues read as items, with their version; the current version is the o
   assert.strictEqual(currentVersion([{ id: 3, status: 'open' }, { id: 4, status: 'closed', due_date: '2026-12-01' }]), '3', 'an open version with no date');
 });
 
-test('the key goes in a header file, never on curl\'s command line; the views ask Redmine what they mean', async () => {
+test('the key goes in a header file, never on curl\'s command line; the views ask Redmine what they mean', async (t0) => {
+  // The fixtures' sprint is due on 2026-12-06: read the views on a day it is current.
+  t0.mock.timers.enable({ apis: ['Date'], now: new Date('2026-11-25T12:00:00Z') });
   const { api, calls } = fakeApi(tree());
   const t = redmineTracker(api);
   assert.strictEqual(t.ready(), '');
