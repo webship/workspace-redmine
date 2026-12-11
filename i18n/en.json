@@ -1,0 +1,15 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker`, `podman` or `kubernetes` at the address the runtime gives it (the build says it).",
+  "\"` runs one of Redmine's own rake tasks in its container,",
+  "` points the dashboard's Redmine at the site as that account (a new API key in the plugin's settings, never shown).",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the Redmine step pack; `--run` runs the suite.",
+  "`bash cmd-redmine-project.sh",
+  "`bash cmd-tools-redmine-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "Redmine",
+  "REDMINE",
+  "the official image (7.0.3 by default, `--redmine-version`) on the project's own PostgreSQL, on DDEV at https://"
+]
