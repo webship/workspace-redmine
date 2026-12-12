@@ -215,6 +215,10 @@ suite leaves the site as it found it.
 | Prompt | `redmine-build-and-test` | Build a site and prove it with its first feature |
 | Prompt | `redmine-issue-to-branch` | Work an issue on a branch |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). Redmine itself is GPL-2.0; the plugin runs the official image and carries none of its code.
